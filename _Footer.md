@@ -1,0 +1,2 @@
+[View the main documentation at kb.salvatorelli.group.](https://kb.salvatorelli.group/product/poolmms)  
+_By contributing you grant Salvatorelli Group LLC and Kevin Salvatorelli a non-exclusive, irrevocable, unlimited license to your content._  
